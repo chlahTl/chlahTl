@@ -1,4 +1,4 @@
-# Hi, I'm Hyuk.
+# Hi, I'm Choe.
 
 ```console
 hyuk:~$ ./currently student
