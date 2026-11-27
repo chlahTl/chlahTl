@@ -2,7 +2,6 @@
 
 ```console
 hyuk:~$ ./currently student
-long-term investor
 
 
 hyuk:~$ ./research
